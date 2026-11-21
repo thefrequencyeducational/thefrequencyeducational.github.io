@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111012">
+    <meta name="description" content="Vote for your favourite track on The Frequency.">
+<meta name="robots" content="noindex, nofollow">
+    <title>Fan Frequency Pick | The Frequency</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-page="vote">
+
+    <header class="site-header" id="top">
+
+        <a class="brand" href="index.html" aria-label="The Frequency homepage">
+            <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M24 3 36 8 42 19 39 33 24 44 9 33 6 19 12 8Z"
+                      fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M24 9c-4 4-9 6-9 14 0 7 7 13 9 15 2-2 9-8 9-15 0-8-5-10-9-14Z"
+                      fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="24" cy="17" r="3.5"
+                        fill="none" stroke="currentColor" stroke-width="1.4"/>
+                <path d="M24 21v15M12 13l6 5M36 13l-6 5"
+                      stroke="currentColor" stroke-width="1.4" fill="none"/>
+            </svg>
+            <span>TOMORROWLAND</span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+            <a href="index.html" data-nav="home">The Frequency</a>
+            <a href="profile.html" data-nav="profile">Create Signal</a>
+            <a href="vote.html" data-nav="vote">Vote</a>
+            <a href="about.html">About</a>
+        </nav>
+
+        <div class="header-actions">
+            <span class="demo-label">STUDENT CONCEPT</span>
+
+            <a class="btn btn-coral btn-small" href="profile.html">
+                Create Profile <span aria-hidden="true">↗</span>
+            </a>
+        </div>
+
+        <button class="menu-toggle"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            ☰
+        </button>
+
+    </header>
+
+    <main>
+
+        <section class="page-banner vote-banner">
+            <div class="banner-photo"></div>
+            <div class="banner-gradient"></div>
+
+            <div class="content-wrap banner-content">
+                <p class="eyebrow">YOUR MUSIC. YOUR VOICE.</p>
+
+                <h1>
+                    Fan Frequency<br>
+                    <em>Pick</em>
+                </h1>
+
+                <p>
+                    Four tracks are up for this week's vote.
+                    Which one would you choose?
+                </p>
+            </div>
+
+            <div class="banner-wave"></div>
+        </section>
+
+        <section class="vote-area content-wrap">
+
+            <div class="vote-section-heading">
+                <div>
+                    <p class="eyebrow eyebrow-gold">
+                        THIS WEEK'S PICKS
+                    </p>
+
+                    <h2>Choose your favourite track</h2>
+
+                    <p>
+                        Select one track from the list below
+                        and submit your vote.
+                    </p>
+                </div>
+            </div>
+
+            <div class="vote-grid" id="voteGrid">
+
+                <button class="track-card"
+                        type="button"
+                        data-track="garrix"
+                        aria-pressed="false">
+
+                    <img src="assets/artist-martin.webp"
+                         alt="Martin Garrix">
+
+                    <div class="track-card-info">
+                        <small>PROGRESSIVE HOUSE</small>
+                        <h3>High On Life</h3>
+                        <p>Martin Garrix</p>
+                    </div>
+
+                    <span class="track-check">✓</span>
+                </button>
+
+                <button class="track-card"
+                        type="button"
+                        data-track="charlotte"
+                        aria-pressed="false">
+
+                    <img src="assets/artist-charlotte.webp"
+                         alt="Charlotte de Witte">
+
+                    <div class="track-card-info">
+                        <small>TECHNO</small>
+                        <h3>The Age Of Now</h3>
+                        <p>Charlotte de Witte</p>
+                    </div>
+
+                    <span class="track-check">✓</span>
+                </button>
+
+                <button class="track-card"
+                        type="button"
+                        data-track="tiesto"
+                        aria-pressed="false">
+
+                    <img src="assets/artist-tiesto.webp"
+                         alt="Tiësto">
+
+                    <div class="track-card-info">
+                        <small>BIG ROOM / EDM</small>
+                        <h3>All Nighter</h3>
+                        <p>Tiësto</p>
+                    </div>
+
+                    <span class="track-check">✓</span>
+                </button>
+
+                <button class="track-card"
+                        type="button"
+                        data-track="amelie"
+                        aria-pressed="false">
+
+                    <img src="assets/artist-amelie.webp"
+                         alt="Amelie Lens">
+
+                    <div class="track-card-info">
+                        <small>TECHNO</small>
+                        <h3>Falling</h3>
+                        <p>Amelie Lens</p>
+                    </div>
+
+                    <span class="track-check">✓</span>
+                </button>
+
+            </div>
+
+            <div class="vote-action" id="voteAction">
+
+                <div>
+                    <h3>Ready to vote?</h3>
+
+                    <p id="voteStatus" aria-live="polite">
+                        Choose one of the tracks above to cast your vote.
+                    </p>
+                </div>
+
+                <button class="btn btn-coral"
+                        id="submitVote"
+                        type="button"
+                        disabled>
+                    Submit My Pick <span>→</span>
+                </button>
+
+            </div>
+
+            <div class="vote-confirmation"
+                 id="voteConfirmation"
+                 hidden>
+
+                <div class="success-symbol">✓</div>
+
+                <h2>Thanks for voting!</h2>
+
+                <p id="confirmationText"></p>
+
+                <p class="demo-explainer">
+                    This is a student project demo.
+                    Votes are not saved or counted.
+                </p>
+
+                <div class="confirmation-buttons">
+
+                    <button class="btn btn-outline"
+                            id="voteAgain"
+                            type="button">
+                        Vote again
+                    </button>
+
+                    <a class="btn btn-coral" href="profile.html">
+                        Create Your Signal Profile
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <span>THE FREQUENCY · 200 COUNTRIES. ONE SIGNAL.</span>
+        <span>Unofficial student concept • Not affiliated with Tomorrowland</span>
+    </footer>
+
+    <script src="app.js" defer></script>
+
+</body>
+</html>
