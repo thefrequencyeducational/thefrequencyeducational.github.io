@@ -15,36 +15,37 @@
         body {
             margin: 0;
             min-height: 100vh;
-            padding: 24px;
-            background: #0c080b;
+            padding: 0;
+            background: #071427;
             color: #fff;
             font-family: Arial, sans-serif;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
+            text-align: left;
         }
 
         .container {
-            max-width: 650px;
+            max-width: 760px;
+            padding: 36px 24px 70px;
+            margin: 0 auto;
         }
+
+        h2 { color: #a4d9ff; margin-top: 40px; }
 
         h1 {
             font-size: 42px;
-            color: #ff8575;
+            color: #69c5ff;
             margin-bottom: 24px;
         }
 
         p {
-            font-size: 19px;
+            font-size: 16px;
             line-height: 1.7;
-            color: #ddd5d3;
+            color: #d3e2f5;
         }
 
         a {
-            display: inline-block;
-            margin-top: 30px;
-            color: #ff8575;
+            display: inline;
+            margin-top: 0;
+            color: #69c5ff;
             text-decoration: none;
         }
 
@@ -61,32 +62,104 @@
                 font-size: 16px;
             }
         }
+
+        .site-header {
+            padding: 18px 24px;
+            background: #071629;
+            border-bottom: 1px solid #193958;
+        }
+
+        .brand {
+            display: inline-block;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 1.2px;
+        }
+
+        .student-notice {
+            padding: 11px 20px;
+            background: #0e2b48;
+            color: #c7e4ff;
+            text-align: center;
+            font-size: 12px;
+            line-height: 1.5;
+            border-bottom: 1px solid #28547c;
+        }
+
+        .site-footer {
+            border-top: 1px solid #234664;
+            padding: 20px 24px;
+            color: #b5cfe9;
+            font-size: 11px;
+            line-height: 1.6;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .site-footer { flex-direction: column; }
+            .brand { font-size: 11px; }
+        }
     </style>
 </head>
 
 <body>
 
+    <header class="site-header">
+        <a class="brand" href="index.html">TOMORROWLAND UNOFFICIAL STUDENT CONCEPT</a>
+    </header>
+
+    <div class="student-notice" role="note">
+        Non-commercial academic prototype by Odisee University of Applied Sciences (BBM).
+        Educational purposes only. Not affiliated with or endorsed by Tomorrowland.
+        No real transactions, accounts or user matching.
+    </div>
+
     <div class="container">
+        <p><a href="index.html">← Back to Home</a></p>
         <h1>About This Project</h1>
 
         <p>
-            This website was created by university students
-            as part of a marketing assignment.
+            The Frequency explores music discovery, personalised festival scenes,
+            and connections between fans through shared music preferences.
         </p>
+<h2>Development & Credits</h2>
 
-        <p>
-            The Frequency is a fictional campaign concept.
-            It is not an official Tomorrowland website,
-            and the project is not affiliated with or
-            endorsed by Tomorrowland.
-        </p>
+<p>
+    The Frequency website was developed as part of
+    a student marketing project at Odisee University
+    of Applied Sciences.
+</p>
 
-        <p>
-            The website is for educational purposes only.
-            It is a non-commercial prototype and will not
-            be used for a real marketing campaign.
-        </p>
-<h2>Image Credits</h2>
+<p>
+    <strong>Website Development - Oleh</strong><br>
+    Responsible for planning the website structure,
+    defining the Signal Profile concept and its
+    interactive features, reviewing and customising
+    the website design and content, testing the
+    functionality, fixing issues, and publishing
+    the website through GitHub Pages.
+</p>
+
+<p>
+    <strong>Image Research & Preparation - Oleh</strong><br>
+    Researched and selected artist photographs,
+    checked their copyright information and
+    Creative Commons licences, reviewed usage
+    conditions, cropped and resized the images,
+    and converted them to WebP format to optimise
+    the website's loading performance.
+</p>
+        <h2>Use of AI</h2>
+        <p>AI tools, including ChatGPT, assisted with HTML, CSS, JavaScript, content editing and debugging.
+        Some festival background images were AI-generated for illustrative purposes only.
+        The website content and code were reviewed and customised before publication.</p>
+        <h2>How the Signal Profile works</h2>
+        <p>The Signal Profile, including the name, age, gender and optional social media field, exists only in your browser's temporary page memory.
+        No information is uploaded, saved, or shared. The suggested people are fictional examples,
+        and compatibility percentages are illustrative scores based on selected music preferences, not real matches.</p>
+        <h2>Image Credits</h2>
 
 <p>
     <strong>Martin Garrix</strong><br>
@@ -156,8 +229,13 @@
     Modified images are shared under their respective
     Creative Commons licences.
 </p>
-        <a href="index.html">← Back to Home</a>
+        <p><a href="index.html">← Back to Home</a></p>
     </div>
+
+    <footer class="site-footer">
+        <span>THE FREQUENCY · 200 COUNTRIES. ONE SIGNAL.</span>
+        <span>Non-commercial Odisee BBM student prototype · Not affiliated with Tomorrowland · No real transactions or accounts</span>
+    </footer>
 
 </body>
 </html>

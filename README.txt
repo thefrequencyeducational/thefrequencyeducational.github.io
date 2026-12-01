@@ -1,19 +1,14 @@
-THE FREQUENCY - INTERACTIVE STUDENT PROJECT PROTOTYPE
+THE FREQUENCY - UPDATED BLUE STUDENT PROTOTYPE
 
-OPEN: double-click index.html in a browser.
-PAGES: index.html (Home), profile.html (Create Signal Profile), vote.html (Fan Frequency Pick).
-FILES: styles.css, app.js, assets/.
+Open index.html to browse the site. Upload the contents of this folder to your GitHub Pages repository to publish.
 
-WHAT WORKS:
-- Responsive homepage with artist tiles and playable 12-second promo video.
-- Four-step interactive Signal Profile wizard and live preview, personalized final result.
-- Interactive vote selection with a confirmation state.
-- Navigation between all pages.
+Includes: Home, Create Signal Profile, Fan Frequency Pick, About, assets.
+The Signal Profile has 5 steps: About You, Genres, Mood, Artists and Festival Vibe.
+The demo result provides a fictional person with overlapping music preferences and an illustrative match score.
+No actual account is created, no user information is saved or transmitted, and no messaging/social media integration exists.
+The optional social handle is only a local demo field and does not create links.
+Votes are not saved or counted.
+The About page includes academic attribution, AI-use disclosure and image credits.
+The site is not official Tomorrowland media or affiliated with Tomorrowland.
 
-PRIVACY: No sign-in, database, analytics, localStorage, cookie, or server submission.
-All answers exist in page memory only and disappear on refresh/navigation.
-
-OFFLINE: Site code and media work offline; optional Google Fonts require internet,
-with local font fallbacks available.
-
-IMPORTANT: This is an unofficial educational Tomorrowland campaign concept, not the actual brand website. Visuals are illustrative mockup-derived images; artist photographs are NOT verified originals. This demo does not collect real votes or create real accounts.
+For correct display, keep the assets/ folder next to the HTML files.
