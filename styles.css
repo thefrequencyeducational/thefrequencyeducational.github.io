@@ -1946,3 +1946,61 @@ button:disabled {
         margin-left: auto;
     }
 }
+
+.hero-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.hero-buttons .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .hero-buttons .btn {
+        width: 100%;
+    }
+}
+
+/* More space for the three hero actions */
+.hero {
+    min-height: 570px;
+    height: auto;
+}
+
+.hero-copy {
+    padding-top: 55px;
+    padding-bottom: 90px;
+}
+
+/* Secondary CTA: Fan Frequency Pick */
+.hero-buttons .btn-outline {
+    background: #173d63;
+    border: 1.5px solid #49a9ff;
+    color: #f3f8ff;
+    box-shadow: 0 4px 20px rgba(73, 169, 255, 0.13);
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-buttons .btn-outline:hover {
+    background: #245c8d;
+    box-shadow: 0 6px 24px rgba(73, 169, 255, 0.25);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .hero {
+        min-height: 650px;
+        height: auto;
+    }
+
+    .hero-copy {
+        padding-top: 35px;
+        padding-bottom: 85px;
+    }
+}
+
