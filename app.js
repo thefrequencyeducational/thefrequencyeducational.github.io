@@ -53,11 +53,15 @@ if (page === "home") {
     const closeButton = document.querySelector("[data-close-video]");
 
     if (videoDialog) {
-        if (watchButton) {
-            watchButton.addEventListener("click", () => {
-                videoDialog.showModal();
-            });
-        }
+        
+const watchBtn = document.getElementById("watchBtn");
+
+if (watchBtn) {
+    watchBtn.addEventListener("click", () => {
+        window.location.href = "paid-ad.html";
+    });
+}
+
 
         const closeVideo = () => {
             const video = videoDialog.querySelector("video");
