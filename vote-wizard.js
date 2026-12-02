@@ -145,19 +145,53 @@
 
         // Update summary on step 4.
 
-        if (state.step === 3) {
-            document.getElementById(
-                "recapSong"
-            ).textContent = songs[state.track];
+        
+if (state.step === 3) {
+    document.getElementById("recapSong").textContent =
+        songs[state.track];
 
-            document.getElementById(
-                "recapMoment"
-            ).textContent = state.moment;
+    document.getElementById("recapMoment").textContent =
+        state.moment;
 
-            document.getElementById(
-                "recapVibe"
-            ).textContent = state.vibe;
+    document.getElementById("recapVibe").textContent =
+        state.vibe;
+
+    // Change the final card based on the chosen vibe
+    const vibeStyles = {
+        "High Energy": {
+            icon: "🔥",
+            background: "linear-gradient(145deg, #542c38, #21172d)",
+            border: "#ff8069"
+        },
+        "Emotional": {
+            icon: "💙",
+            background: "linear-gradient(145deg, #173c68, #101c3a)",
+            border: "#62b5ff"
+        },
+        "Underground": {
+            icon: "🌀",
+            background: "linear-gradient(145deg, #382c5d, #17162f)",
+            border: "#ae89ff"
+        },
+        "Feel-Good": {
+            icon: "✨",
+            background: "linear-gradient(145deg, #23544d, #102d35)",
+            border: "#65e4bd"
         }
+    };
+
+    const style = vibeStyles[state.vibe];
+    const recap = document.querySelector(".vote-recap");
+    const icon = document.querySelector(".vote-recap-wave");
+
+    if (style && recap && icon) {
+        icon.textContent = style.icon;
+        recap.style.background = style.background;
+        recap.style.borderColor = style.border;
+        icon.style.color = style.border;
+    }
+}
+
 
         updateButtons();
 
